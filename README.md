@@ -1,6 +1,6 @@
 # drone-pemetaan-perkebunan-indonesia
 # Drone untuk Pemetaan Lahan Perkebunan di Indonesia
-# Nama : Canny Jackson || NIM : 21S25046 || Manajemen Rekayasa 
+# Nama : Canny Jackson || NIM : 21S25046 || Manajemen Rekayasa 2
 
 ## 1. Deskripsi Proyek
 
