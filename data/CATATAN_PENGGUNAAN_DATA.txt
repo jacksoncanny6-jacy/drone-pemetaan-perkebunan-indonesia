@@ -1,0 +1,8 @@
+CATATAN PENGGUNAAN DATA
+
+1. Angka luas areal 2023-2024 diambil dari Statistik Pertanian 2025 Kementerian Pertanian.
+2. Jumlah perusahaan adalah jumlah perusahaan perkebunan besar per jenis tanaman, tahun 2023, dari BPS. Angka antarjenis tanaman tidak dijumlahkan karena kemungkinan perusahaan mengelola lebih dari satu komoditas.
+3. Produksi perkebunan besar 2024 dari BPS dalam ribu ton.
+4. Harga perangkat adalah harga penawaran publik yang ditampilkan Drone Nation pada halaman harga per Juli 2026. Isi paket dan stok harus dikonfirmasi kembali kepada penjual sebelum analisis perbandingan final.
+5. BIG melaporkan praktik pengambilan data menggunakan drone pada area perkebunan sekitar 120 hektare dalam uji implementasi. Itu bukan angka permintaan komersial.
+6. Data ini adalah data awal untuk repository. Periksa kembali publikasi sumber, satuan, periode, dan URL sebelum pengumpulan tugas.

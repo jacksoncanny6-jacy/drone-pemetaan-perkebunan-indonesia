@@ -1,0 +1,13 @@
+﻿nama_field_atau_variabel,definisi,satuan_atau_format,periode,jenis_data_yang_diperbolehkan,contoh_status,sumber_utama,catatan_penggunaan
+data_id,Kode unik untuk setiap baris data,Teks,Tidak berlaku,Identitas data,ID,Internal,Jangan ubah jika sudah direferensikan dari tabel lain.
+kategori_indikator,Kelompok indikator yang dianalisis,Teks,Tidak berlaku,Klasifikasi,Data pasar / harga / kegiatan,Internal,Membantu menyaring jenis indikator.
+indikator,Nama variabel yang diukur atau dicatat,Teks,Tidak berlaku,Definisi variabel,Luas areal perkebunan,Sumber terkait,Jaga konsistensi nama indikator.
+komoditas_atau_produk,Komoditas perkebunan atau produk perangkat yang menjadi subjek,Teks,Tidak berlaku,Kategori subjek,Kelapa sawit / Matrice 4E,Sumber terkait,Jangan campur komoditas dengan nama produsen.
+nilai,Angka yang dilaporkan oleh sumber,Numerik,Mengikuti periode_observasi,Data observasi atau harga publik,Nilai angka sumber,Sumber terkait,Simpan tanpa pemisah ribuan agar mudah diproses.
+satuan,Unit pengukuran untuk nilai,Teks,Tidak berlaku,Satuan asli sumber,hektare / perusahaan / ribu ton / rupiah,Sumber terkait,Jangan membandingkan angka dengan satuan berbeda tanpa konversi.
+periode_observasi,Tahun atau tanggal yang dirujuk data,Tahun atau tanggal ISO,Mengikuti sumber,Periode asli sumber,2024 / 2026-10-02,Sumber terkait,Jangan mengganti tahun data menjadi tahun akses.
+status_data,Label sifat dan asal angka,Teks,Tidak berlaku,"DATA OBSERVASI SEKUNDER, PROKSI, ESTIMASI, ASUMSI, SIMULASI",DATA OBSERVASI SEKUNDER,Internal dan sumber,Setiap angka harus memiliki label yang benar.
+sumber_id,Kode yang menghubungkan data ke source_log.csv,Teks,Tidak berlaku,Referensi silang,SRC-01,source_log.csv,Pastikan setiap kode sumber tersedia di source_log.csv.
+catatan_keterbatasan,"Penjelasan cakupan, batas inferensi, dan caveat data",Teks,Tidak berlaku,Keterangan metodologis,Bukan data permintaan drone,Sumber terkait,Jangan menghapus keterbatasan saat memakai data untuk grafik.
+tanggal_akses,Tanggal ketika sumber diakses,YYYY-MM-DD,Tanggal akses,Metadata sumber,2026-12-22,Catatan peneliti,Berbeda dari tahun observasi data.
+url,Alamat halaman sumber yang digunakan,URL,Tidak berlaku,Tautan sumber,https://...,Penerbit resmi,Uji tautan sebelum laporan final; bila perlu tandai PERLU VERIFIKASI.
